@@ -84,16 +84,16 @@ The **Zero Trust Dashboard** provides an automated, real-time view of an organiz
 ### 🗂 Metrics Table
 | Control | Domain | Score (%) |
 |---------|--------|-----------|
-| A.12.7 | Technical Vulnerability Management | 53 |
-| A.5.1 | InfoSec Policies | 37 |
-| A.6.1 | Org InfoSec | 0 |
-| A.8.2 | Risk Management | 36 |
-| A.9.2 | Access Control | 30 |
-| Application | Application | 61 |
-| Data | Data | 12 |
-| Device | Device | 59 |
-| Identity | Identity | 7 |
-| Network | Network | 86 |
+| A.12.7 | Technical Vulnerability Management | 81 |
+| A.5.1 | InfoSec Policies | 51 |
+| A.6.1 | Org InfoSec | 43 |
+| A.8.2 | Risk Management | 4 |
+| A.9.2 | Access Control | 80 |
+| Application | Application | 63 |
+| Data | Data | 24 |
+| Device | Device | 58 |
+| Identity | Identity | 78 |
+| Network | Network | 79 |
 
 ## 🚦 Color Codes
 
